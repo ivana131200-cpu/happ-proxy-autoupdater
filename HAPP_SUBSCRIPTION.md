@@ -2,13 +2,13 @@
 
 **Статус:** ✅ Успешно протестировано и обновлено  
 **Отобрано рабочих серверов:** `105`  
-**Время обновления (UTC):** `2026-12-14 20:16:06`
+**Время обновления (UTC):** `2026-12-15 17:48:35`
 
 ---
 
 ### 📲 Ссылка для клиента Happ (Добавьте 1 раз):
 ```text
-happ://crypt5/fzvd1hlUBGNvmBy2f2nFwz1c20BIRL8hxY0aYZmtYS+fGEcL69BNB41dd9qT6QA+xco3kyrESm+CP1buur6GiC1Hiru3cAyNNq/8XSiDUDNhdVUQgzqhLB+PFgYOI0gQjw8V4njfpTL4NANeE9E0xqDRJE3JSbLjOvu7gKGWgaOz7DLvk7sGs5A4WMZdP2o54sl33VHw0Xf12K9Mdmod1zM7eVKjbYItVs3xvauGH6swLn/nCirn+q8Ss7BOdGGb9IFFpFBW4y8VHGLVVi6/NOg7oRtKLnGL1MbldHnfoL9sdNl6P/US/zRc446dIezZpd0TG3iLIEZBtlsf8Q4frM4KW7Jt9RaK2uW+DWZCt/iawXGxEch+D4jFqX0QWIkUNIQoWWlPa0Ka/72p2yK8EdBxKJUOl+awC6OSHL8LoBn5WzxOMWf1idDybFWIogBBGboN0Hz8Rx+iRv8TNgJNXIo1z/EZyxm0inHmIOOf2EIAb96vK+uSOvnvgo8vdcfrt/azdVz4xn6HTcsGZdPp8fPF2cO0eZ3rrCNEVors1y5MFUvxElcnvUKeBFAEuzLqxzGTXr0EfnQLEKx7g+Ira4EuKwZC2WnUmz83EqLuET2XZEUfUcoHorsPQrW1Wab8CrFe+0b1zYLwe6klAbcrbewjuV0pbl3nEiD1s6U5jyBoRNyK1QW9wOJm+4+HVbJ8P7hFY0Op8SKC1o1RC0pwx8un06Jq9eaY8e5U1QRUsHeHUHWOcw4xBV3jEpVMLJqVUY5Dfs5HyZJM6wIwTjofcjR0JFUQ8b5ti6KXHWP8H2hXP2KGIBaPpbkQ0a9pVhZiGQIu34mjAMp1EIbOLH/IxuLWLBorpzR8pLtSUZz47YgwFKh8vXcytYpsWj2N5Iuv0NAuSV+Xx4SyqPno8FH1rE9sfoc=ff
+happ://crypt5/fzvdSA9l6tlEGz65I6JxXZnH20dfup8ChDHTZD4dng6OP7CCRyya+2OMPpTvYk7zHvY1G0cizHMUJyQx8BnUxnkxnouSXC3OTvm9g4u9upSt+4auioAbpUsMxR9C9JldVb/qpJ3iQFqhidddmFiTvdZ0Mb5tY293nOhRfcsSNOws7Djz3bNvPhjxFl+gZDnEUTQY0I/H7ncenYiLzij5TZjfgNcB3WtUOvtmr7LQ1zUPqj4D6XCx8fvXIv7eOrMWrlL1zIsdPZGwU4H3z6RkqQVEZnpmHr1VjM0c/pQGby3xYNPCK5brd/aNfq7V8mhQqa4TqhBL0ymzjfPY5LZy9XecJ6osLwrg0Ac0u4mZIjXaKLc/FFuQMza6GsYs8+HdKxCdrWZbN51e7NKc8IZ4w4SZOFD7zOYyiWgla3oFxukX4ILdJljofATKiN7LXoR7ymXGfRrE2Yl8Knlz3uKJwljqTzbdlqKx7Hdt/roOx5uNFgIP/Nhbs6w3FUMRmvQzw9qO7P96uDnN+K5xEcBt06KTZBApJER9ZMBcNBuiXWfx+Me2wfYkNj0DxyF2Rx/jphb2X2N0viEeixe9j7lp8i7bQFSqZ3jaZghnSbzMJd5YTiAkkeu3pZ+5g1Eenz27fShBhhFJlrM84ax68s0dHpgOW1ymheB/rlu4ZbZQgKBgkSlq7wnp3luGDmO3oBiE4b8lLHu/a3blu5CyGGXNOpUE/jCByce1Ptjd98i5LJY2FsRHqxX+S4cAPUdZdCRtJsmHwT/qJoYWudcU2YEDa8iM5uL0xiDLfIvqJSitxXDKsxprAEXBr4wIPo1c6sys6oa/mIAnz5ego8N/usfkmMuHwp9duuLRfTFNgUW4FlX87qusnH+DYEb0WfSkyTkuNn0q+j9iXQ/vPCTvjppc2WX+fos=ff
 ```
 
 ---
@@ -26,5 +26,5 @@ happ://crypt5/fzvd1hlUBGNvmBy2f2nFwz1c20BIRL8hxY0aYZmtYS+fGEcL69BNB41dd9qT6QA+xc
 
 ### 🌐 Постоянный адрес подписки (Gist RAW):
 ```text
-https://gist.githubusercontent.com/ivana131200-cpu/0d9b0ac97df08e2647d74a2734478123/raw/subscription.txt
+https://gist.githubusercontent.com/ivana131200-cpu/60fb8f3cd6f32d42a5ef5fac78a307f5/raw/subscription.txt
 ```
